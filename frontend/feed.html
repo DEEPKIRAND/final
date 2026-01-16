@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script>
+if (!localStorage.getItem("loggedIn")) {
+    window.location.href = "index.html";
+}
+</script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram clone </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<div class="container">
+        <!-- starting nav section of instagram -->
+        <nav>
+            <div class="navbar">
+                <div class="instagram-text-logo">
+                    <img decoding="async" src="https://i.postimg.cc/qMFTcDw1/instagram-text.png" id="white-color" alt="">
+                </div>
+                <div class="sub-section" id="clicked">
+                    <i class="fa-solid fa-house" ></i>
+                    <a href="#">Dark-mode</a>
+                </div>
+                <div class="sub-section" >
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <a href="#">Search</a>
+                </div>
+                <div class="sub-section" >
+                    <i class="fa-regular fa-compass"></i>
+                    <a href="#">Explore</a>
+                </div>
+                <div class="sub-section">
+                    <i class="fa-solid fa-clapperboard"></i>
+                    <a href="#">Reels</a>
+                </div>
+                <div class="sub-section">
+                    <i class="fa-regular fa-message"></i>
+                    <a href="#">Messages</a>
+                </div>
+                <div class="sub-section" id="hidden2">
+                    <i class="fa-regular fa-heart"></i>
+                    <a href="#">Notification</a>
+                </div>
+                <div class="sub-section" id="openUpload">
+                    <i class="fa-solid fa-square-plus"></i>
+                    <a href="javascript:void(0)">Create</a>
+                </div>
+                <div class="sub-section">
+                    <div class="profile-img">
+                        <img decoding="async" src="profile.jpeg" alt="">
+                    </div>
+                    <a href="#">Profile</a>
+                </div>
+                <div class="menu-section " id="hidden">
+                    <i class="fa-solid fa-bars"></i>
+                    <a href="#">More</a>
+                </div>
+                <div class="menu-section" onclick="logout()">
+    <i class="fa-solid fa-right-from-bracket"></i>
+    <a href="#">Logout</a>
+</div>
+
+            </div>
+
+        </nav>
+        <div class="middle-section">
+            <div class="post-section">
+                <div class="nav-hidden">
+                    <div class="nav-hidden-logo" id="white-2color">
+                        <img decoding="async" src="https://i.postimg.cc/qMFTcDw1/instagram-text.png" alt="">
+                    </div>
+                   <div class="nav-hide-2">
+                     <i class="fa-regular fa-heart"></i>
+                     <i class="fa-regular fa-paper-plane"></i>
+                   </div>
+                </div>
+                <div class="story-section">
+                    <div class="story">
+                        <div class="story-image">
+                            <img decoding="async" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQueF8GSgJv5WU5Ox9Xrvau0PegMgcYsQRmb9iQ6_Ts0OT2XQcXsBN-gwVOEoznSZ0gy1RZ1fwJF5gjNli_745tTcaaRCKL6f4i3nz7PWY&s=10" alt="">
+                        </div>
+                        <span>leomessi</span>
+                    </div>
+                    <div class="story">
+                        <div class="story-image">
+                            <img decoding="async" src="https://cdn.britannica.com/48/252748-050-C514EFDB/Virat-Kohli-India-celebrates-50th-century-Cricket-November-15-2023.jpg" alt="">
+                        </div>
+                        <span>virat.koh..</span>
+                    </div>
+                    <div class="story" id="story-2">
+                        <div class="story-image">
+                            <img decoding="async" src="https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2234200789.jpg?c=original&q=w_860,c_fill" alt="">
+                        </div>
+                        <span>cristiano</span>
+                    </div>
+                    <div class="story" id="story-3">
+                        <div class="story-image"  >
+                            <img decoding="async" src="https://m.media-amazon.com/images/M/MV5BM2JhZWJmMDEtNTU5MS00YmQ3LTk1NjMtOGFlMjM2MjZlNjg5XkEyXkFqcGc@._V1_.jpg" alt="">
+                        </div>
+                        <span>arianagr..</span>
+                    </div>
+                    <div class="story" id="story-4">
+                        <div class="story-image">
+                            <img decoding="async" src="https://imageio.forbes.com/specials-images/imageserve/646e6affb9a2a85595a62c39/0x0.jpg?format=jpg&crop=1573,1574,x239,y256,safe&height=416&width=416&fit=bounds" alt="">
+                        </div>
+                        <span>taylorswi..</span>
+                    </div>
+                    <div class="story" id="story-5">
+                        <div class="story-image">
+                            <img decoding="async" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Neymar_Jr_presentation_-_Press_conference_for_PSG_001_%28cropped%29.jpg/250px-Neymar_Jr_presentation_-_Press_conference_for_PSG_001_%28cropped%29.jpg" alt="">
+                        </div>
+                        <span>neymarjr</span>
+                    </div>
+                    <div class="story" id="story-6">
+                        <div class="story-image">
+                            <img decoding="async" src="https://i.guim.co.uk/img/media/67944850a1b5ebd6a0fba9e3528d448ebe360c60/359_0_2469_1482/master/2469.jpg?width=1200&height=900&quality=85&auto=format&fit=crop&s=1157be337c6e200937b038797d772f5f" alt="">
+                        </div>
+                        <span>billieei..</span>
+                    </div>
+                    <div class="story" id="story-7">
+                        <div class="story-image">
+                            <img decoding="async" src="https://media.voguearabia.com/photos/6819d1d8ab0eb8b684f6d5dd/2:3/w_2560%2Cc_limit/GettyImages-2213072415.jpg" alt="">
+                        </div>
+                        <span>iamsrk</span>
+                    </div>
+                </div>
+                <div class="post-area" id="feed">
+                    <div class="post-main">
+                        <div class="post-header">
+                            <div class="post-left-header">
+                             <div class="post-image">
+                                 <img decoding="async" src="https://images.unsplash.com/photo-1461800919507-79b16743b257?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjB8fG1lbnMlMjBpbWFnZXN8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&w=600&q=60" alt="">
+                             </div>
+                             <p class="post-username">
+                                Vin Diesel</p>
+                            <i class="fa-solid fa-certificate"></i>
+                             <span class="one-day"> . 1h </span>
+                            </div>
+                            <i class="fa-solid fa-grip-lines"></i>
+                         </div>
+                         <div class="post-main-image">
+                            <img decoding="async" src="https://images.unsplash.com/photo-1535223289827-42f1e9919769?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTR8fHRlY2hub2xvZ3l8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&w=600&q=60" alt="">
+                         </div>
+                         <div class="post-fotter">
+                            <div class="post-fotter-left">
+                                <i class="fa-regular fa-heart"></i>
+                                <i class="fa-regular fa-message"></i>
+                                <i class="fa-regular fa-paper-plane"></i>
+                            </div>
+                                <i class="fa-regular fa-bookmark"></i>
+                         </div>
+                         <div class="post-description">
+                            <p class="post-liked">Liked by others</p>
+
+                            <div class="commentsList"></div>
+
+                            <input type="text" class="commentInput" placeholder="Add a comment...">
+                            <button class="commentBtn">Post</button>
+                            <p class="commentStatus"></p>
+                        </div>
+
+
+                    </div>
+                    <div class="post-main">
+                        <div class="post-header">
+                            <div class="post-left-header">
+                             <div class="post-image">
+                                 <img decoding="async" src="https://plus.unsplash.com/premium_photo-1684953583774-ccdded89e093?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8Ym95c3xlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&w=600&q=60" alt="">
+                             </div>
+                             <p class="post-username">
+                                Miley Cyrus</p>
+                             <i class="fa-solid fa-certificate"></i>
+                             <span class="one-day"> . 1d </span>
+                            </div>
+                            <i class="fa-solid fa-grip-lines"></i>
+                         </div>
+                         <div class="post-main-image">
+                            <img decoding="async" src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTl8fHdlYiUyMGRldmxvcG1lbnR8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&w=600&q=60" alt="">
+                         </div>
+                         <div class="post-fotter">
+                            <div class="post-fotter-left">
+                                <i class="fa-regular fa-heart"></i>
+                                <i class="fa-regular fa-message"></i>
+                                <i class="fa-regular fa-paper-plane"></i>
+                            </div>
+                                <i class="fa-regular fa-bookmark"></i>
+                         </div>
+                         <<div class="post-description">
+                            <p class="post-liked">Liked by others</p>
+
+                            <div class="commentsList"></div>
+
+                            <input type="text" class="commentInput" placeholder="Add a comment...">
+                            <button class="commentBtn">Post</button>
+                            <p class="commentStatus"></p>
+                        </div>
+
+                    </div>
+                    <div class="post-main">
+                        <div class="post-header">
+                            <div class="post-left-header">
+                        <div class="post-image">
+                            <img decoding="async" src="https://cdn.pixabay.com/photo/2016/11/29/01/34/man-1866574_1280.jpg" alt="">
+                            </div>
+                            <p class="post-username">
+                                Katy Perry</p>
+                            <i class="fa-solid fa-certificate"></i>
+                            <span class="one-day"> . 5h </span>
+                            </div>
+                            <i class="fa-solid fa-grip-lines"></i>
+                        </div>
+                        <div class="post-main-image">
+                            <img decoding="async" src="https://images.unsplash.com/photo-1528109966604-5a6a4a964e8d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8dmlkZW9zfGVufDB8fDB8fHww&auto=format&fit=crop&w=600&q=60" alt="">
+                        </div>
+                        <div class="post-fotter">
+                            <div class="post-fotter-left">
+                                <i class="fa-regular fa-heart"></i>
+                                <i class="fa-regular fa-message"></i>
+                                <i class="fa-regular fa-paper-plane"></i>
+                            </div>
+                                <i class="fa-regular fa-bookmark"></i>
+                        </div>
+                        <div class="post-description">
+                            <p class="post-liked">Liked by others</p>
+
+                            <div class="commentsList"></div>
+
+                            <input type="text" class="commentInput" placeholder="Add a comment...">
+                            <button class="commentBtn">Post</button>
+                            <p class="commentStatus"></p>
+                            </div>
+
+                    </div>
+                    <div class="post-main">
+                        <div class="post-header">
+                            <div class="post-left-header">
+                            <div class="post-image">
+                                <img decoding="async" src="https://images.unsplash.com/photo-1567591370504-80142b28f1c1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8a3Jpc2huYXxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&w=600&q=60" alt="">
+                            </div>
+                            <p class="post-username">
+                                Lady Gaga</p>
+                            <i class="fa-solid fa-certificate"></i>
+                            <span class="one-day"> . 5d </span>
+                            </div>
+                            <i class="fa-solid fa-grip-lines"></i>
+                        </div>
+                        <div class="post-main-image">
+                            <img decoding="async" src="https://images.unsplash.com/photo-1694676517357-25cd4d8f67f1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxlZGl0b3JpYWwtZmVlZHw0fHx8ZW58MHx8fHx8&auto=format&fit=crop&w=600&q=60" alt="">
+                        </div>
+                        <div class="post-fotter">
+                            <div class="post-fotter-left">
+                                <i class="fa-regular fa-heart"></i>
+                                <i class="fa-regular fa-message"></i>
+                                <i class="fa-regular fa-paper-plane"></i>
+                            </div>
+                                <i class="fa-regular fa-bookmark"></i>
+                        </div>
+                        <div class="post-description">
+                            <p class="post-liked">Liked by others</p>
+
+                            <div class="commentsList"></div>
+
+                            <input type="text" class="commentInput" placeholder="Add a comment...">
+                            <button class="commentBtn">Post</button>
+                            <p class="commentStatus"></p>
+                        </div>
+
+                    </div>
+                    <div class="post-main">
+                        <div class="post-header">
+                            <div class="post-left-header">
+                             <div class="post-image">
+                                 <img decoding="async" src="https://cdn.pixabay.com/photo/2016/11/29/01/34/man-1866574_1280.jpg" alt="">
+                             </div>
+                             <p class="post-username">
+                                Nicki Minaj</p>
+                             <i class="fa-solid fa-certificate"></i>
+                             <span class="one-day"> . 1w </span>
+                            </div>
+                            <i class="fa-solid fa-grip-lines"></i>
+                         </div>
+                         <div class="post-main-image">
+                            <img decoding="async" src="https://images.unsplash.com/photo-1692885228334-e3cdcb9cfad7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxlZGl0b3JpYWwtZmVlZHwxMTh8fHxlbnwwfHx8fHw%3D&auto=format&fit=crop&w=600&q=60" alt="">
+                         </div>
+                         <div class="post-fotter">
+                            <div class="post-fotter-left">
+                                <i class="fa-regular fa-heart"></i>
+                                <i class="fa-regular fa-message"></i>
+                                <i class="fa-regular fa-paper-plane"></i>
+                            </div>
+                                <i class="fa-regular fa-bookmark"></i>
+                        </div>
+                        <div class="post-description">
+                            <p class="post-liked">Liked by others</p>
+
+                            <div class="commentsList"></div>
+
+                            <input type="text" class="commentInput" placeholder="Add a comment...">
+                            <button class="commentBtn">Post</button>
+                            <p class="commentStatus"></p>
+                        </div>
+
+                    </div>
+                    <div class="post-main">
+                        <div class="post-header">
+                            <div class="post-left-header">
+                             <div class="post-image">
+                                 <img decoding="async" src="https://images.unsplash.com/photo-1567591370504-80142b28f1c1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8a3Jpc2huYXxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&w=600&q=60" alt="">
+                             </div>
+                             <p class="post-username">
+                                Lady Gaga</p>
+                             <i class="fa-solid fa-certificate"></i>
+                             <span class="one-day"> . 5d </span>
+                            </div>
+                            <i class="fa-solid fa-grip-lines"></i>
+                         </div>
+                         <div class="post-main-image">
+                            <img decoding="async" src="https://plus.unsplash.com/premium_photo-1675433344518-21eb72dfc7a5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MzF8fG5hdHVyZXxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&w=600&q=60" alt="">
+                         </div>
+                         <div class="post-fotter">
+                            <div class="post-fotter-left">
+                                <i class="fa-regular fa-heart"></i>
+                                <i class="fa-regular fa-message"></i>
+                                <i class="fa-regular fa-paper-plane"></i>
+                            </div>
+                                <i class="fa-regular fa-bookmark"></i>
+                         </div>
+                        <div class="post-description">
+                        <p class="post-liked">Liked by others</p>
+
+                        <div class="commentsList"></div>
+
+                        <input type="text" class="commentInput" placeholder="Add a comment...">
+                        <button class="commentBtn">Post</button>
+                        <p class="commentStatus"></p>
+                    </div>
+
+                    </div>
+                    <div class="post-main">
+                        <div class="post-header">
+                            <div class="post-left-header">
+                             <div class="post-image">
+                                 <img decoding="async" src="https://images.unsplash.com/photo-1567591370504-80142b28f1c1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8a3Jpc2huYXxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&w=600&q=60" alt="">
+                             </div>
+                             <p class="post-username">
+                                Lady Gaga</p>
+                             <i class="fa-solid fa-certificate"></i>
+                             <span class="one-day"> . 5d </span>
+                            </div>
+                            <i class="fa-solid fa-grip-lines"></i>
+                         </div>
+                         <div class="post-main-image">
+                            <img decoding="async" src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8bmV3c3xlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&w=600&q=60" alt="">
+                         </div>
+                         <div class="post-fotter">
+                            <div class="post-fotter-left">
+                                <i class="fa-regular fa-heart"></i>
+                                <i class="fa-regular fa-message"></i>
+                                <i class="fa-regular fa-paper-plane"></i>
+                            </div>
+                                <i class="fa-regular fa-bookmark"></i>
+                         </div>
+                        <div class="post-description">
+                            <p class="post-liked">Liked by others</p>
+
+                            <div class="commentsList"></div>
+
+                            <input type="text" class="commentInput" placeholder="Add a comment...">
+                            <button class="commentBtn">Post</button>
+                            <p class="commentStatus"></p>
+                        </div>
+
+                    </div>
+                    <div class="post-main">
+                        <div class="post-header">
+                            <div class="post-left-header">
+                             <div class="post-image">
+                                 <img decoding="async" src="https://images.unsplash.com/photo-1567591370504-80142b28f1c1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8a3Jpc2huYXxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&w=600&q=60" alt="">
+                             </div>
+                             <p class="post-username">
+                                Lady Gaga</p>
+                             <i class="fa-solid fa-certificate"></i>
+                             <span class="one-day"> . 5d </span>
+                            </div>
+                            <i class="fa-solid fa-grip-lines"></i>
+                         </div>
+                         <div class="post-main-image">
+                            <img decoding="async" src="https://images.unsplash.com/photo-1593376853899-fbb47a057fa0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjB8fHJvYm90fGVufDB8fDB8fHww&auto=format&fit=crop&w=600&q=60" alt="">
+                         </div>
+                         <div class="post-fotter">
+                            <div class="post-fotter-left">
+                                <i class="fa-regular fa-heart"></i>
+                                <i class="fa-regular fa-message"></i>
+                                <i class="fa-regular fa-paper-plane"></i>
+                            </div>
+                                <i class="fa-regular fa-bookmark"></i>
+                         </div>
+                        <div class="post-description">
+                            <p class="post-liked">Liked by others</p>
+
+                            <div class="commentsList"></div>
+
+                            <input type="text" class="commentInput" placeholder="Add a comment...">
+                            <button class="commentBtn">Post</button>
+                            <p class="commentStatus"></p>
+                        </div>
+
+                    </div>
+                    <div class="post-main">
+                        <div class="post-header">
+                            <div class="post-left-header">
+                             <div class="post-image">
+                                 <img decoding="async" src="https://images.unsplash.com/photo-1567591370504-80142b28f1c1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8a3Jpc2huYXxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&w=600&q=60" alt="">
+                             </div>
+                             <p class="post-username">
+                                Lady Gaga</p>
+                             <i class="fa-solid fa-certificate"></i>
+                             <span class="one-day"> . 5d </span>
+                            </div>
+                            <i class="fa-solid fa-grip-lines"></i>
+                         </div>
+                         <div class="post-main-image">
+                            <img decoding="async" src="https://plus.unsplash.com/premium_photo-1680807869144-9a88225849b9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fGdpcmxzJTIwcGhvdG98ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&w=600&q=60" alt="">
+                         </div>
+                         <div class="post-fotter">
+                            <div class="post-fotter-left">
+                                <i class="fa-regular fa-heart"></i>
+                                <i class="fa-regular fa-message"></i>
+                                <i class="fa-regular fa-paper-plane"></i>
+                            </div>
+                                <i class="fa-regular fa-bookmark"></i>
+                         </div>
+                        <div class="post-description">
+                            <p class="post-liked">Liked by others</p>
+
+                            <div class="commentsList"></div>
+
+                            <input type="text" class="commentInput" placeholder="Add a comment...">
+                            <button class="commentBtn">Post</button>
+                            <p class="commentStatus"></p>
+                        </div>
+
+                    </div>
+                    <div class="post-main">
+                        <div class="post-header">
+                            <div class="post-left-header">
+                             <div class="post-image">
+                                 <img decoding="async" src="https://images.unsplash.com/photo-1567591370504-80142b28f1c1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8a3Jpc2huYXxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&w=600&q=60" alt="">
+                             </div>
+                             <p class="post-username">
+                                Lady Gaga</p>
+                             <i class="fa-solid fa-certificate"></i>
+                             <span class="one-day"> . 5d </span>
+                            </div>
+                            <i class="fa-solid fa-grip-lines"></i>
+                         </div>
+                         <div class="post-main-image">
+                            <img decoding="async" src="https://images.unsplash.com/photo-1598128558393-70ff21433be0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8dXJsfGVufDB8fDB8fHww&auto=format&fit=crop&w=600&q=60" alt="">
+                         </div>
+                         <div class="post-fotter">
+                            <div class="post-fotter-left">
+                                <i class="fa-regular fa-heart"></i>
+                                <i class="fa-regular fa-message"></i>
+                                <i class="fa-regular fa-paper-plane"></i>
+                            </div>
+                                <i class="fa-regular fa-bookmark"></i>
+                         </div>
+                         <div class="post-description">
+                            <p class="post-liked">Liked by others</p>
+
+                            <div class="commentsList"></div>
+
+                            <input type="text" class="commentInput" placeholder="Add a comment...">
+                            <button class="commentBtn">Post</button>
+                            <p class="commentStatus"></p>
+                        </div>
+
+                    </div>
+                </div>
+           </div>
+           <div class="follow-section">
+                <div class="profile-follow profile-foolow-hovering">
+                    <div class="profile-follow-left">
+                        <div class="profile-follow-image">
+                            <img decoding="async" src="profile.jpeg" alt="">
+                        </div>
+                        <div class="profile-follow-content">
+                            <p class="profile-id">_deepkiran_</p>
+                            <p class="profile-name">DEEP KIRAN</p>
+                        </div>
+                    </div>
+                    <a href="#" class="follow">switch</a>
+                </div>
+                 <div class="suggestion-follow">
+                    <p class="suggestion">Suggested for you</p>
+                    <a href="#" class="see-all">see all</a>
+                 </div>
+                 <div class="profile-follow profile-foolow-hovering">
+                    <div class="profile-follow-left">
+                        <div class="profile-follow-image">
+                            <img decoding="async" src="https://www.shutterstock.com/image-vector/user-profile-icon-vector-avatar-600nw-2220431045.jpg" alt="">
+                        </div>
+                        <div class="profile-follow-content">
+                            <p class="profile-id">coetofficial</p>
+                            <p class="profile-name">Followed by deva.priya__</p>
+                        </div>
+                    </div>
+                    <a href="#" class="follow">follow</a>
+                </div>
+                <div class="profile-follow profile-foolow-hovering">
+                    <div class="profile-follow-left">
+                        <div class="profile-follow-image">
+                            <img decoding="async" src="https://www.shutterstock.com/image-vector/user-profile-icon-vector-avatar-600nw-2220431045.jpg" alt="">
+                        </div>
+                        <div class="profile-follow-content">
+                            <p class="profile-id">ceeeyess</p>
+                            <p class="profile-name">Followed by _theertha_anand_ + 2 more
+                            </p>
+                        </div>
+                    </div>
+                    <a href="#" class="follow">follow</a>
+                </div>
+                <div class="profile-follow profile-foolow-hovering">
+                    <div class="profile-follow-left">
+                        <div class="profile-follow-image">
+                            <img decoding="async" src="https://www.shutterstock.com/image-vector/user-profile-icon-vector-avatar-600nw-2220431045.jpg" alt="">
+                        </div>
+                        <div class="profile-follow-content">
+                            <p class="profile-id">coet22s</p>
+                            <p class="profile-name">Followed by _theertha_anand_ +....
+                            </p>
+                        </div>
+                    </div>
+                    <a href="#" class="follow">follow</a>
+                </div>
+                <div class="profile-follow profile-foolow-hovering">
+                    <div class="profile-follow-left">
+                        <div class="profile-follow-image">
+                            <img decoding="async" src="https://www.shutterstock.com/image-vector/user-profile-icon-vector-avatar-600nw-2220431045.jpg" alt="">
+                        </div>
+                        <div class="profile-follow-content">
+                            <p class="profile-id">agnitus_coet</p>
+                            <p class="profile-name">Followed by gopi_ka_
+                            </p>
+                        </div>
+                    </div>
+                    <a href="#" class="follow">follow</a>
+                </div>
+                <div class="profile-follow profile-foolow-hovering">
+                    <div class="profile-follow-left">
+                        <div class="profile-follow-image">
+                            <img decoding="async" src="https://www.shutterstock.com/image-vector/user-profile-icon-vector-avatar-600nw-2220431045.jpg" alt="">
+                        </div>
+                        <div class="profile-follow-content">
+                            <p class="profile-id">helloguyss</p>
+                            <p class="profile-name">New to Instagram</p>
+                        </div>
+                    </div>
+                    <a href="#" class="follow">follow</a>
+                </div>
+                <p class="copyrights"> @All rights reserved by Group_15</p>
+           </div>
+        </div>
+
+</div>
+<!-- Upload Modal -->
+<div id="uploadModal" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,.6); z-index:2000;">
+  <div style="
+    background:#fff;
+    width:350px;
+    max-height:80vh;
+    overflow-y:auto;
+    margin:120px auto;
+    padding:20px;
+    border-radius:10px;
+">
+
+    <h3 style="margin-bottom:10px;">Create new post</h3>
+
+    <input type="file" id="imageInput" accept="image/*">
+    <br><br>
+
+    <img id="previewImage"
+     style="
+       display:none;
+       width:100%;
+       max-height:250px;
+       object-fit:contain;
+       border-radius:8px;
+       margin-bottom:10px;
+     ">
+
+
+    <label>
+      <input type="checkbox" id="hideToggle" checked>
+      Hide sensitive content
+    </label>
+
+    <br><br>
+
+
+    <br><br>
+    <button id="createBtn">Create</button>   
+    <button id="uploadBtn" style="padding:8px 15px;">Upload</button>
+    <button id="closeModal" style="padding:8px 15px;">Cancel</button>
+  </div>
+</div>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+
+    const openUpload = document.getElementById("openUpload");
+    const uploadModal = document.getElementById("uploadModal");
+    const closeModal = document.getElementById("closeModal");
+
+    const imageInput = document.getElementById("imageInput");
+    const previewImage = document.getElementById("previewImage");
+    const uploadBtn = document.getElementById("uploadBtn");
+    const hideToggle = document.getElementById("hideToggle");
+    const feed = document.getElementById("feed");
+
+    openUpload.onclick = () => uploadModal.style.display = "block";
+    closeModal.onclick = () => uploadModal.style.display = "none";
+
+    imageInput.onchange = () => {
+        const file = imageInput.files[0];
+        if (!file) return;
+
+        previewImage.src = URL.createObjectURL(file);
+        previewImage.style.display = "block";
+    };
+
+    uploadBtn.onclick = async () => {
+        if (!imageInput.files.length) {
+            alert("Select an image first");
+            return;
+        }
+
+        const formData = new FormData();
+        formData.append("file", imageInput.files[0]);
+        formData.append("hide", hideToggle.checked);
+
+        const response = await fetch("http://127.0.0.1:8000/upload", {
+            method: "POST",
+            body: formData
+        });
+
+        const blob = await response.blob();
+        const imageURL = URL.createObjectURL(blob);
+
+        const post = document.createElement("div");
+        post.className = "post-main";
+
+        post.innerHTML = `
+            <div class="post-header">
+                <div class="post-left-header">
+                    <div class="post-image">
+                        <img src="profile.jpeg">
+                    </div>
+                    <p class="post-username">_deepkiran_</p>
+                    <span class="one-day"> • just now</span>
+                </div>
+                <i class="fa-solid fa-grip-lines"></i>
+            </div>
+
+            <div class="post-main-image">
+                <img src="${imageURL}">
+            </div>
+
+            <div class="post-fotter">
+                <div class="post-fotter-left">
+                    <i class="fa-regular fa-heart"></i>
+                    <i class="fa-regular fa-message"></i>
+                    <i class="fa-regular fa-paper-plane"></i>
+                </div>
+                <i class="fa-regular fa-bookmark"></i>
+            </div>
+
+            <div class="post-description">
+                <p class="post-liked">Liked by others</p>
+
+                <div class="commentsList"></div>
+
+                <input type="text" class="commentInput" placeholder="Add a comment...">
+                <button class="commentBtn">Post</button>
+                <p class="commentStatus"></p>
+            </div>
+        `;
+
+
+        feed.prepend(post);
+
+        uploadModal.style.display = "none";
+        imageInput.value = "";
+        previewImage.style.display = "none";
+    };
+});
+</script>
+<script>
+document.addEventListener("click", async (e) => {
+    if (e.target.classList.contains("commentBtn")) {
+
+        const input = e.target.previousElementSibling;
+        const status = e.target.nextElementSibling;
+
+        const comment = input.value.trim();
+        if (!comment) return;
+
+        const formData = new FormData();
+        formData.append("comment", comment);
+
+        const res = await fetch("http://127.0.0.1:8000/check_comment", {
+            method: "POST",
+            body: formData
+        });
+
+        const data = await res.json();
+
+        if (data.status === "blocked") {
+            status.style.color = "red";
+            status.innerText = "❌ Comment blocked (toxic)";
+        } else {
+            status.style.color = "green";
+            status.innerText = `✅ (${data.sentiment})`;
+
+            // SHOW COMMENT ON UI
+            const commentBox = document.createElement("p");
+            commentBox.innerText = comment;
+            commentBox.style.marginTop = "5px";
+
+            input.parentElement.appendChild(commentBox);
+            input.value = "";
+        }
+    }
+});
+</script>
+
+
+
+</body>
+</html>

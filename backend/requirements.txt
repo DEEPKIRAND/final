@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-multipart
+
+opencv-python
+numpy
+
+ultralytics
+
+textblob
+langdetect
+googletrans==4.0.0rc1
+
+pillow
